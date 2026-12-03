@@ -1,0 +1,11 @@
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+data/input/*
+data/output/*
+!data/input/.gitkeep
+!data/output/.gitkeep
+.pytest_cache/
